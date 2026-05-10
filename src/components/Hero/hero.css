@@ -1,0 +1,131 @@
+#section-1 nav {
+  display: flex;
+  align-items: center;
+  padding: 50px 40px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.showreel-wrap {
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 180px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.showreel-wrap:hover svg {
+  margin-right: -3px;
+}
+
+.showreel-wrap svg {
+  height: 17px;
+  margin-right: 5px;
+  transition: margin-right 0.5s ease;
+}
+
+.showreel {
+  font-size: 1.3rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.menu-button {
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+  cursor: pointer;
+}
+
+.button-bar {
+  height: 2px;
+  width: 20px;
+  background-color: #fff;
+  transition: width 0.5s ease;
+}
+
+.menu-button:hover .button-bar:nth-child(2) {
+  width: 20px;
+}
+
+.button-bar:nth-child(2) {
+  width: 16px;
+}
+
+.hero-title,
+.hero-content {
+  margin-top: 70px;
+  display: flex;
+}
+
+.hero-left,
+.hero-right {
+  position: relative;
+  flex: 1;
+}
+
+.line {
+  position: absolute;
+  width: 160px;
+  height: 1px;
+  background-color: #ee3333;
+}
+
+.line-1 {
+  left: 40%;
+  top: 30%;
+  transform: rotate(-45deg);
+}
+
+.line-2 {
+  top: -25%;
+  right: 15%;
+  width: 680px;
+  transform: rotate(45deg);
+}
+
+.hero-left {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-family: "GT Sectra Display Bold";
+  font-size: 12rem;
+  text-align: right;
+  letter-spacing: -5px;
+  line-height: 0.85;
+}
+
+.hero-wrap {
+  width: 100%;
+  margin: 70px 0 0 120px;
+}
+
+.hero-sub {
+  width: 37.5%;
+  font-size: 2.3rem;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.hero-desc {
+  margin-top: 20px;
+  width: 37.5%;
+  font-size: 1.4rem;
+  color: #a0a8dcb3;
+  line-height: 1.75;
+}
+
+.hero-ul {
+  margin-top: 70px;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-link {
+  color: #fff;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,168 @@
+.info-wrap {
+  position: fixed;
+  bottom: 100px;
+  right: 50px;
+}
+
+.info-title {
+  font-family: "Gilroy-Bold";
+  font-size: 0.8rem;
+  letter-spacing: 5px;
+  left: -250px;
+  top: 30px;
+  text-align: end;
+}
+
+.info-desc {
+  margin-top: 20px;
+  font-size: 2.2rem;
+  font-weight: 300;
+  line-height: 1.4;
+  text-align: end;
+}
+
+#section-2 {
+  margin-top: 370px;
+  position: relative;
+}
+
+.feature-line {
+  width: 680px;
+  transform: rotate(-45deg);
+  bottom: 10%;
+  right: 0;
+}
+
+.feature-project {
+  margin-left: 22.5%;
+  font-family: "GT Sectra Display Bold";
+  font-size: 0.8rem;
+  color: #646d9e;
+  letter-spacing: 5px;
+}
+
+.feature-list {
+  margin-top: 40px;
+  margin-left: 22.5%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 60px;
+}
+
+.feature {
+  font-size: 8rem;
+  color: #bbc2e54d;
+  font-weight: 100;
+}
+
+.feature a {
+  position: relative;
+  transition: color 0.5s ease;
+}
+
+.feature a:hover {
+  color: #fff;
+}
+
+.feature a::before {
+  width: 200px;
+  position: absolute;
+  font-family: "Gilroy-Bold";
+  font-size: 0.9rem;
+  letter-spacing: 5px;
+  left: -250px;
+  top: 30px;
+  text-align: end;
+}
+
+.feature:nth-child(1) a:before {
+  content: "2020 - ON GOING";
+}
+
+.feature:nth-child(2) a:before {
+  content: "2018 - TODAY";
+}
+
+.feature:nth-child(3) a:before {
+  content: "2015 - TODAY";
+}
+
+.feature:nth-child(4) a:before {
+  content: "2016";
+}
+
+.feature:nth-child(5) a:before {
+  content: "2012 - TODAY";
+}
+
+.feature:nth-child(6) a:before {
+  content: "2017";
+}
+
+.feature:nth-child(7) a:before {
+  content: "2016 - ONGOING";
+}
+
+.canvas-overlay {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-image: url("/background-xl.png");
+  background-size: cover;
+  background-position: top center;
+  z-index: 0;
+  transition: opacity 0.5s linear;
+}
+
+main:has(.feature a:hover) .canvas-overlay {
+  opacity: 0;
+}
+
+.background {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition:
+    opacity 0.5s linear,
+    background-color 0.5s linear;
+}
+
+main:has(.feature:nth-child(1) a:hover) .background:nth-child(1) {
+  opacity: 1;
+  background: #020d26;
+}
+
+main:has(.feature:nth-child(2) a:hover) .background:nth-child(2) {
+  opacity: 1;
+  background: #091031;
+}
+
+main:has(.feature:nth-child(3) a:hover) .background:nth-child(3) {
+  opacity: 1;
+  background: #000e30;
+}
+
+main:has(.feature:nth-child(4) a:hover) .background:nth-child(4) {
+  opacity: 1;
+  background: #1a1f2b;
+}
+
+main:has(.feature:nth-child(5) a:hover) .background:nth-child(5) {
+  opacity: 1;
+  background: #051678;
+}
+
+main:has(.feature:nth-child(6) a:hover) .background:nth-child(6) {
+  opacity: 1;
+  background: #0d2734;
+}
+
+main:has(.feature:nth-child(7) a:hover) .background:nth-child(7) {
+  opacity: 1;
+  background: #660000;
+}
